@@ -1,6 +1,6 @@
 # 🚀 Code-Quality-Analysis
 
-> A full-stack, AI-enhanced development environment that offers intelligent, human-style code reviews, file-wise code scoring, and multi-language execution — built by [Shiv Vardhan Singh Sikarwar](https://github.com/Shivvardhan).
+> A full-stack, AI-enhanced development environment that offers intelligent, human-style code reviews, file-wise code scoring, and multi-language execution — built by [Shiv Vardhan Singh Sikarwar](https://github.com/Shivvardhan) ,[Abhinay Pandey](https://github.com/justabhinay).
 
 ---
 
